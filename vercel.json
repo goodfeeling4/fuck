@@ -3,13 +3,7 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "g-paper\\.vercel\\.app"
-        }
-      ],
-      "destination": "https://gpaper.uljhanzero.in/:path*",
+      "destination": "https://uljhanzero.in/:path*",
       "permanent": true
     }
   ]
