@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "g-paper\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://gpaper.uljhanzero.in/:path*",
+      "permanent": true
+    }
+  ]
+}
